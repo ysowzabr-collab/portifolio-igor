@@ -75,6 +75,9 @@ img{-webkit-user-drag:none;user-select:none}
 .project .dashboard-shell+a{margin-top:0}
 .project .dashboard-shell .dashboard-watermark{font-size:clamp(11px,1.2vw,14px);color:rgba(255,255,255,.7)}
 
+/* Identidade visual: card do manual Corral */
+.brand-card{display:grid;grid-template-columns:1.2fr .8fr;gap:32px;align-items:center;background:var(--white);border:1px solid var(--line);border-radius:18px;padding:20px}.brand-cover img{width:100%;height:auto;border-radius:12px;display:block}.brand-text h3{font-size:28px;line-height:1.15;margin:10px 0 12px}.brand-text p{color:var(--muted);margin:0 0 16px;font-size:15px}
+@media(max-width:800px){.brand-card{grid-template-columns:1fr}}
 /* Rodada 2: cases em etapas, galeria das landing pages e contato */
 .case-steps{margin:0 0 20px;display:grid;gap:12px}.case-steps div{display:grid;gap:2px}.case-steps dt{font-size:11px;font-weight:800;letter-spacing:.1em;text-transform:uppercase;color:var(--accent)}.case-steps dd{margin:0;font-size:14px;color:var(--muted);line-height:1.55}
 .lp-grid{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:16px}.lp-grid .lp-card{grid-column:span 2}.lp-grid .lp-card:nth-child(4){grid-column:2/span 2}
@@ -107,7 +110,7 @@ footer a{text-decoration:none}footer a:hover{color:var(--accent)}
 <body>
 <div class="wrap">
 <nav><div class="brand">IGOR SOUZA<span style="color:var(--accent)">.</span></div>
-<div class="navlinks"><a href="#sobre">Sobre</a><a href="#bi">BI & Dados</a><a href="#digitais">Landing pages</a><a href="#competencias">Competências</a><a href="#contato">Contato</a></div></nav>
+<div class="navlinks"><a href="#sobre">Sobre</a><a href="#bi">BI & Dados</a><a href="#digitais">Landing pages</a><a href="#identidade">Identidade</a><a href="#competencias">Competências</a><a href="#contato">Contato</a></div></nav>
 <header class="hero">
 <div><div class="eyebrow">Portfólio · E-commerce, dados e marketing</div>
 <h1>Dados de e‑commerce claros para decidir rápido.</h1>
@@ -166,8 +169,13 @@ footer a{text-decoration:none}footer a:hover{color:var(--accent)}
 </div></article>
 </div>
 </section>
+<section id="identidade">
+<div class="section-top"><div><div class="eyebrow">04 / Identidade visual</div><h2>Uma marca do zero, até o manual.</h2></div><p>Projeto fictício de um country club, do manifesto ao logo principal, reunido em um manual de identidade visual.</p></div>
+<article class="brand-card"><a class="brand-cover" href="docs/corral-manual-identidade-visual.pdf" target="_blank" rel="noopener" aria-label="Abrir o manual de identidade visual da Corral Country Club em PDF"><img src="img/corral-capa.webp" width="1280" height="720" loading="lazy" alt="Capa do manual de identidade visual da Corral Country Club, com fachada de madeira e logo"></a>
+<div class="brand-text"><div class="number">MANUAL · 18 PÁGINAS</div><h3>Corral Country Club</h3><p>Manifesto, logo principal e a lógica por trás do brasão: escudo de clube, ferradura e a letra C. A marca foi pensada para aparecer na fachada, na camiseta, na sacola e na caneca.</p><a href="docs/corral-manual-identidade-visual.pdf" target="_blank" rel="noopener">Abrir manual em PDF ↗</a><div class="tagline">Projeto fictício · Identidade visual</div></div></article>
+</section>
 <section id="competencias">
-<div class="section-top"><div><div class="eyebrow">04 / Competências</div><h2>Ferramentas e frentes de atuação.</h2></div></div>
+<div class="section-top"><div><div class="eyebrow">05 / Competências</div><h2>Ferramentas e frentes de atuação.</h2></div></div>
 <div class="skills-grid">
 <article class="skill-card"><h3>Dados & indicadores</h3><p>Looker Studio, Power BI (básico), Excel, KPIs, análise de desempenho e relatórios gerenciais.</p></article>
 <article class="skill-card"><h3>Marketing & performance</h3><p>Meta Ads, Google Analytics, CRM, mídia paga, SEO, campanhas e acompanhamento de conversão.</p></article>
